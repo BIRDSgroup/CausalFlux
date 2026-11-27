@@ -1,6 +1,6 @@
 # Modeling and dissecting bidirectional feedback in gene-metabolite systems using the CausalFlux (CF) method
 
-This is the official repository of the paper "Modeling and dissecting bidirectional feedback in gene-metabolite systems using the CausalFlux method" by Nilesh Subramanian, Pavan Kumar, Raghunathan Rengasamy, Nirav Bhatt, and Manikandan Narayanan.
+This is the official repository of the manuscript "Modeling and dissecting bidirectional feedback in gene-metabolite systems using the CausalFlux method" by Nilesh Subramanian, Pavan Kumar, Raghunathan Rengasamy, Nirav Bhatt, and Manikandan Narayanan (available as a bioRxiv preprint [here](https://doi.org/10.64898/2026.04.10.717623)).
  <!-- ![GH_1-1](https://github.com/BIRDSgroup/CausalFlux/blob/main/Application%20of%20CF%20on%20TMs/GH_1-1.png) -->
 <img src="https://github.com/BIRDSgroup/CausalFlux/blob/main/Application%20of%20CF%20on%20TMs/GH_1-1.png" alt="CausalFlux Overview" style="width:35%; height:auto;">
 
